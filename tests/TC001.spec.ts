@@ -8,5 +8,6 @@ test('@smokeTest-TC001',async ({ page }) => {
  await obj.openApplication();
  await obj.login();
  await obj.logout();
+ console.log ("Excecution completed");
 });
 
